@@ -44,3 +44,7 @@ Previous lesson:
 ![pexels-mccutcheon-1148998](https://github.com/user-attachments/assets/f6e56772-d3d6-4cf1-9e7b-7ab17f3719ff =200x200)
 stolbitsa.com/fistachka/zaviruha<br><br>
 
+![6](https://github.com/user-attachments/assets/3bf69168-61c2-4b84-82c4-ad15203cd603)
+![5](https://github.com/user-attachments/assets/39cc0750-a340-4be1-83fe-c61468e6c1af)
+
+
