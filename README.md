@@ -3,7 +3,7 @@
 "Завируха" ("Белый снег") ВИА "Верасы" 1982г. 3 часть
 ![6](https://github.com/user-attachments/assets/3bf69168-61c2-4b84-82c4-ad15203cd603)
 
-<iframe width="315" height="560" src="https://www.youtube.com/embed/5tdvO3iUvy0" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"allowfullscreen></iframe>
+<iframe width="315" height="560" src="https://www.youtube.com/embed/iDPSQ1VdnJo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"allowfullscreen></iframe>
 <iframe width="560" height="315" src="https://www.youtube.com/embed/AsU5E5TnjwI" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"allowfullscreen></iframe>
 
 Белы снег, белы снег, белы снег, белы клён,
@@ -26,7 +26,7 @@ stolbitsa.com/fistachka/zaviruha2<br><br>
 "Zavirukha (White Snow...)"  1982 VIA Verasy 3 st verse
 ![6](https://github.com/user-attachments/assets/3bf69168-61c2-4b84-82c4-ad15203cd603)
 
-<iframe width="315" height="560" src="https://www.youtube.com/embed/MIYWqYXL2vs" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"allowfullscreen></iframe>
+<iframe width="315" height="560" src="https://www.youtube.com/embed/hj9qOKcdoW4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"allowfullscreen></iframe>
 <iframe width="560" height="315" src="https://www.youtube.com/embed/KRhHKlKgoic" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"allowfullscreen></iframe>
 
 Bely sneg, bely sneg, bely sneg, bely klyon,
